@@ -4,6 +4,12 @@
 ## About Me:
 
 
+- Upload sensitivity analysis of HVG and All genes for spatial datasets
+- NMF on pancrease datasets
+- Partial cell quantificaiton
+- Image alignment
+
+
 **Table of content**
 1. Stratification of single cells, population analysis, differential expression - single cell RNA sequencing meta analysis and data integration
 2. Cross platform Spatial Omics Data Analysis using R and Python
