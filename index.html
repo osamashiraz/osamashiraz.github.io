@@ -260,7 +260,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <p>Pipelines, platform benchmarking and QC; segmentation; cell states and trajectories; inferred cell–cell communication in the tumour–immune microenvironment.</p>
         <ul>
           <li>Single-cell and spatial pipelines and QC; benchmarking of Chromium, Visium HD and Xenium</li>
-          <li>cnmfgpu: GPU consensus NMF for gene programs · open source</li>
+          <li><a href="https://osamashiraz.github.io/spatial-omics-toolkit/">Spatial Omics Toolkit</a>: cnmfgpu (GPU gene programs), histology_align (H&amp;E and IF onto Xenium DAPI), qupath-roi-exporter (ROI crops for figures) · open source</li>
           <li>Inferred tumour–immune communication by Visium HD, MUC16 · <i>Cancer Lett</i> 2026 (led the analysis)</li>
           <li>IDO-1⁺ tolerogenic dendritic cells in patients' spleens, scRNA-seq · <i>Cancer Lett</i> 2024</li>
           <li>Region-level spatial profiling (GeoMx) of mixed ductal-lobular breast cancer · <i>PNAS</i> 2024 (first author)</li>
@@ -325,7 +325,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap">
     <div class="sh">
       <div class="eyebrow">Selected projects</div>
-      <h2>Open code behind published work.</h2>
+      <h2>Open tools and the code behind published work.</h2>
+      <p>The single-cell and spatial tools are gathered on one page: <a href="https://osamashiraz.github.io/spatial-omics-toolkit/">Spatial Omics Toolkit →</a></p>
     </div>
     <div class="projects">
       <article class="proj feature">
@@ -339,6 +340,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <h3>cnmfgpu</h3>
         <p>Consensus NMF on the GPU (CUDA, Apple silicon or CPU) for gene programs in single-cell and spatial data. Keeps cNMF's own consensus so outputs match the original, and is benchmarked against cNMF and clustering on public datasets.</p>
         <div class="links"><a href="https://github.com/osamashiraz/cnmfgpu">Code</a></div>
+      </article>
+      <article class="proj">
+        <div class="k">Software · image alignment</div>
+        <h3>histology_align</h3>
+        <p>Puts H&amp;E and IF images, from the same or a neighbouring section, into the pixel grid of a Xenium run's DAPI image. Each fit gets a QC grade and picture, and the transform is written for Xenium Explorer and QuPath. Benchmarked against 10x's published alignments on public data.</p>
+        <div class="links"><a href="https://github.com/osamashiraz/histology_align">Code</a></div>
+      </article>
+      <article class="proj">
+        <div class="k">Software · figures</div>
+        <h3>qupath-roi-exporter</h3>
+        <p>Command-line QuPath tool that crops annotated regions out of whole-slide H&amp;E or stained OME-TIFFs at chosen magnifications, with ROI outlines and scale bars, for publication figures.</p>
+        <div class="links"><a href="https://github.com/osamashiraz/qupath-roi-exporter">Code</a></div>
       </article>
       <article class="proj">
         <div class="k">Spatial · breast cancer</div>
